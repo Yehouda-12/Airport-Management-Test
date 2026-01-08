@@ -1,7 +1,6 @@
 import { Airport } from "../classes/airportClass.js";
 import {
   RegularPassenger,
-  StudentPassenger,
 } from "../classes/passengersClass.js";
 import assert from "node:assert";
 import { describe, test } from "node:test";
